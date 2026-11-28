@@ -1,0 +1,28 @@
+name: Feature
+description: A new behaviour or a change to an existing one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+      description: The change, as behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem or motivation.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach
+      description: Optional. How it could work, and alternatives considered.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related work
+      description: Optional. Links to PRs, review threads, or stoganet/<repo>#N.
