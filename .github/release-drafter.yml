@@ -1,0 +1,26 @@
+name-template: v$RESOLVED_VERSION
+tag-template: v$RESOLVED_VERSION
+change-template: "- $TITLE (#$NUMBER)"
+change-title-escapes: '\<*_&'
+categories:
+  - title: Breaking changes
+    semver-increment: minor
+    exclusive: true
+    when:
+      conventional:
+        breaking: true
+  - title: Features
+    semver-increment: minor
+    exclusive: true
+    when:
+      conventional:
+        type: feat
+  - title: Fixes
+    exclusive: true
+    when:
+      conventional:
+        type: fix
+  - title: Other
+    collapse-after: 0
+template: |
+  $CHANGES
