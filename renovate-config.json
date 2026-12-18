@@ -3,7 +3,7 @@
   "extends": ["config:best-practices"],
   "timezone": "Europe/Helsinki",
   "schedule": ["before 6am on saturday"],
-  "minimumReleaseAge": "7 days",
+  "minimumReleaseAge": "3 days",
   "platformAutomerge": false,
   "dependencyDashboard": { "enabled": false },
   "prHourlyLimit": 0,
