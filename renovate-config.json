@@ -31,6 +31,11 @@
       "groupName": "all major dependencies",
       "automerge": false,
       "addLabels": ["review-needed"]
+    },
+    {
+      "matchManagers": ["github-actions", "dockerfile"],
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ]
 }
