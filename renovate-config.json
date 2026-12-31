@@ -36,6 +36,10 @@
       "matchManagers": ["github-actions", "dockerfile"],
       "matchUpdateTypes": ["digest", "pinDigest"],
       "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "automerge": true
     }
   ]
 }
